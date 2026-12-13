@@ -6,7 +6,7 @@ from pathlib import Path
 from calibration_core import ROOT, features, predict
 from evaluate import parse_score
 
-MODEL = json.loads((ROOT / "calibration.json").read_text())
+MODEL = json.loads((ROOT / "configs/calibration.json").read_text())
 
 
 def calibrate_score(essay, raw):

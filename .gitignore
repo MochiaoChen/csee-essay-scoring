@@ -8,3 +8,4 @@ results/
 *.joblib
 *.csv
 *.jsonl
+archive/

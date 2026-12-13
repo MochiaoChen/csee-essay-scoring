@@ -19,7 +19,7 @@ from urllib.request import Request, urlopen
 
 
 ENDPOINT = "https://api.deepseek.com/chat/completions"
-DEFAULT_PROMPT = Path(__file__).with_name("system_prompt.txt")
+DEFAULT_PROMPT = Path(__file__).resolve().parents[1] / "prompts/system_prompt.txt"
 SCORE_PATTERN = re.compile(r"(?:[0-9]|1[0-9]|20)(?:\.[05])?")
 PREDICTION_FIELDS = ("sample_id", "gold", "prediction", "error")
 DIMENSIONS = {"content": 8, "language": 8, "structure": 4}
@@ -177,7 +177,7 @@ def run(args):
     pending = [row for row in rows if row["sample_id"] not in predictions]
     if pending:
         key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
-        env_file = Path(__file__).resolve().with_name(".env")
+        env_file = Path(__file__).resolve().parents[1] / ".env"
         if not key and env_file.is_file():
             for line in env_file.read_text(encoding="utf-8").splitlines():
                 name, sep, value = line.partition("=")

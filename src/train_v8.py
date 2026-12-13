@@ -21,7 +21,7 @@ def split_data():
         != "ddca4267564ceedd251b6f3ff366043590d5014f4e4be53e74279cf4178d3e74"
     ):
         raise ValueError("Expected the pinned CSEE CSV. See README.")
-    indices = json.loads(Path("split.json").read_text())
+    indices = json.loads(Path("configs/split.json").read_text())
     excluded = set(indices["explore"] + indices["dev"])
     pool = {}
     with path.open(newline="", encoding="utf-8-sig") as f:

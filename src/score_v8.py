@@ -31,7 +31,7 @@ def evaluate(rows, folder, name):
         meta, gold, base = load(folder)
         if gold != {i["sample_id"]: i["gold"] for i in rows}:
             raise ValueError("Sample mismatch")
-        ref = json.loads((RESULTS.parent / "settings.json").read_text())
+        ref = json.loads((RESULTS.parent / "configs/settings.json").read_text())
         for k in ("system_prompt_sha256", "request_options"):
             if meta[k] != ref[k]:
                 raise ValueError("Unexpected settings")
