@@ -1,0 +1,104 @@
+{
+  "minilm_lora": {
+    "qwk": 0.71119,
+    "mae": 1.67359,
+    "bias": 0.39381,
+    "pred_sd": 2.7199,
+    "high_bias": -2.16987,
+    "high_mae": 2.20192,
+    "low_bias": 1.62004,
+    "low_mae": 2.06054,
+    "high_recall": 0.16667,
+    "high_fpr": 0.01336,
+    "review_recall": 0.42308,
+    "review_precision": 0.25882
+  },
+  "deberta": {
+    "qwk": 0.67739,
+    "mae": 1.6685,
+    "bias": -0.60972,
+    "pred_sd": 2.18378,
+    "high_bias": -3.57692,
+    "high_mae": 3.57692,
+    "low_bias": 1.33403,
+    "low_mae": 1.78497,
+    "high_recall": 0.0,
+    "high_fpr": 0.0,
+    "review_recall": 0.51923,
+    "review_precision": 0.31765,
+    "qwk_delta_ci95": [
+      -0.0457,
+      -0.0209
+    ],
+    "mae_delta_ci95": [
+      -0.0551,
+      0.0437
+    ]
+  },
+  "qwen": {
+    "qwk": 0.61576,
+    "mae": 1.69984,
+    "bias": -0.13676,
+    "pred_sd": 1.805,
+    "high_bias": -3.64423,
+    "high_mae": 3.64423,
+    "low_bias": 2.37265,
+    "low_mae": 2.45825,
+    "high_recall": 0.0,
+    "high_fpr": 0.0,
+    "review_recall": 0.44231,
+    "review_precision": 0.27059,
+    "qwk_delta_ci95": [
+      -0.111,
+      -0.0807
+    ],
+    "mae_delta_ci95": [
+      -0.0222,
+      0.076
+    ]
+  },
+  "pair": {
+    "qwk": 0.65937,
+    "mae": 1.65145,
+    "bias": -0.37167,
+    "pred_sd": 1.96733,
+    "high_bias": -3.59615,
+    "high_mae": 3.59615,
+    "low_bias": 1.85386,
+    "low_mae": 2.07516,
+    "high_recall": 0.0,
+    "high_fpr": 0.0,
+    "review_recall": 0.49359,
+    "review_precision": 0.30196,
+    "qwk_delta_ci95": [
+      -0.0643,
+      -0.0393
+    ],
+    "mae_delta_ci95": [
+      -0.0702,
+      0.0246
+    ]
+  },
+  "all": {
+    "qwk": 0.70101,
+    "mae": 1.56642,
+    "bias": -0.11618,
+    "pred_sd": 2.17494,
+    "high_bias": -3.125,
+    "high_mae": 3.125,
+    "low_bias": 1.77871,
+    "low_mae": 2.0167,
+    "high_recall": 0.0,
+    "high_fpr": 0.0,
+    "review_recall": 0.5,
+    "review_precision": 0.30588,
+    "qwk_delta_ci95": [
+      -0.0181,
+      -0.0022
+    ],
+    "mae_delta_ci95": [
+      -0.141,
+      -0.0721
+    ]
+  }
+}

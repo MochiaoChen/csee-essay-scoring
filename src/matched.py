@@ -11,14 +11,14 @@ from cross_prompt import graduation
 from experiments import rounded
 
 
-def compare(y, preds):
+def compare(y, preds, reference="frozen"):
     rng = np.random.default_rng(20261213)
     indices = rng.integers(len(y), size=(1500, len(y)))
     out = {}
     for name, p in preds.items():
         out[name] = {k: v["mean"] for k, v in summary([stats(y, p)]).items()}
-        if name != "frozen":
-            a, b = rounded(p)[indices], rounded(preds["frozen"])[indices]
+        if name != reference:
+            a, b = rounded(p)[indices], rounded(preds[reference])[indices]
             gold = y[indices]
             out[name]["qwk_delta_ci95"] = interval(qwk(gold, a) - qwk(gold, b))
             out[name]["mae_delta_ci95"] = interval(

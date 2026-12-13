@@ -26,6 +26,10 @@ On a third set of 2,000 graduation essays, reviewing the highest-ranked 10% by f
 
 On 2,552 additional graduation essays with the same 500 training labels, three MiniLM adapters averaged together achieved QWK 0.710 versus 0.675 for frozen features. Blending their predictions with the frozen model reduced MAE from 1.668 to 1.611. See the [Colab experiment](docs/minilm.md) and [matched comparisons](reports/matched.json).
 
+## Larger models on the same essays
+
+On the matched 2,552 essays, MiniLM LoRA had higher QWK (0.711) than fully fine-tuned DeBERTa-v3-base (0.677) or Qwen3-0.6B LoRA (0.616). Averaging all three gave the lowest MAE in this comparison (1.566). See [training and high-score analysis](docs/backbones.md).
+
 ## Cycling results
 
 | Method | QWK ↑ | MAE ↓ | Within 2 points |
