@@ -50,9 +50,7 @@ def extract(text):
     return " ".join(tags), features
 
 
-if __name__ == "__main__":
-    train, _ = split_data()
-    target = graduation(0, 2000)
+def predict_style(train, target):
     tags, dense = zip(*(extract(r["essay"]) for r in train + target))
     n = len(train)
     vec = TfidfVectorizer(
@@ -68,8 +66,14 @@ if __name__ == "__main__":
     model = Ridge(alpha=1, solver="lsqr", tol=1e-5).fit(
         x[:n], [r["gold"] for r in train]
     )
+    return model.predict(x[n:])
+
+
+if __name__ == "__main__":
+    train, _ = split_data()
+    target = graduation(0, 2000)
     np.savez(
         "data/style.npz",
         ids=[r["sample_id"] for r in target],
-        pred=model.predict(x[n:]),
+        pred=predict_style(train, target),
     )

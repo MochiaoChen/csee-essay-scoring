@@ -18,6 +18,10 @@ Cycling-trained v8 achieved **0.740 QWK** on the first 1,000 graduation essays a
 
 The last two rows average 100 support samples. Matching the score spread improved agreement while increasing absolute error. See [transfer experiments and reproduction](docs/transfer.md), [bootstrap results](reports/transfer.json) and [all calibration runs summarized](reports/adaptation.json).
 
+## Offline grading and human review
+
+On a third set of 2,000 graduation essays, reviewing the highest-ranked 10% by frozen writing features found 54 of 110 essays graded at least 15 by humans. Adding 500 target labels and a character kernel raised that count to about 56. Batch adjustment improved threshold recall but left the ranking unchanged. See the [offline study](docs/offline.md) and [results](reports/offline.json).
+
 ## Cycling results
 
 | Method | QWK ↑ | MAE ↓ | Within 2 points |
