@@ -71,9 +71,12 @@ def predict_style(train, target):
 
 if __name__ == "__main__":
     train, _ = split_data()
-    target = graduation(0, 2000)
+    import sys
+
+    full = "--all" in sys.argv
+    target = graduation(0, 6552 if full else 2000)
     np.savez(
-        "data/style.npz",
+        "data/style_all.npz" if full else "data/style.npz",
         ids=[r["sample_id"] for r in target],
         pred=predict_style(train, target),
     )

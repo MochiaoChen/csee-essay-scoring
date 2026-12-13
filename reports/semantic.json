@@ -1,0 +1,822 @@
+{
+  "reuse": {
+    "n": 1000,
+    "high_n": 46,
+    "semantic": {
+      "qwk": {
+        "mean": 0.18518,
+        "sd": 0.0
+      },
+      "mae": {
+        "mean": 3.564,
+        "sd": 0.0
+      },
+      "bias": {
+        "mean": -3.166,
+        "sd": 0.0
+      },
+      "pred_sd": {
+        "mean": 1.65876,
+        "sd": 0.0
+      },
+      "high_bias": {
+        "mean": -7.81522,
+        "sd": 0.0
+      },
+      "high_mae": {
+        "mean": 7.81522,
+        "sd": 0.0
+      },
+      "low_bias": {
+        "mean": 0.48844,
+        "sd": 0.0
+      },
+      "low_mae": {
+        "mean": 1.64451,
+        "sd": 0.0
+      },
+      "high_recall": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "high_fpr": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "review_recall": {
+        "mean": 0.19565,
+        "sd": 0.0
+      },
+      "review_precision": {
+        "mean": 0.09,
+        "sd": 0.0
+      }
+    },
+    "style": {
+      "qwk": {
+        "mean": 0.6139,
+        "sd": 0.0
+      },
+      "mae": {
+        "mean": 1.75,
+        "sd": 0.0
+      },
+      "bias": {
+        "mean": 0.215,
+        "sd": 0.0
+      },
+      "pred_sd": {
+        "mean": 2.08661,
+        "sd": 0.0
+      },
+      "high_bias": {
+        "mean": -3.23913,
+        "sd": 0.0
+      },
+      "high_mae": {
+        "mean": 3.23913,
+        "sd": 0.0
+      },
+      "low_bias": {
+        "mean": 2.65896,
+        "sd": 0.0
+      },
+      "low_mae": {
+        "mean": 2.84393,
+        "sd": 0.0
+      },
+      "high_recall": {
+        "mean": 0.04348,
+        "sd": 0.0
+      },
+      "high_fpr": {
+        "mean": 0.00314,
+        "sd": 0.0
+      },
+      "review_recall": {
+        "mean": 0.43478,
+        "sd": 0.0
+      },
+      "review_precision": {
+        "mean": 0.2,
+        "sd": 0.0
+      }
+    },
+    "base": {
+      "100": {
+        "qwk": {
+          "mean": 0.68655,
+          "sd": 0.01595
+        },
+        "mae": {
+          "mean": 1.63475,
+          "sd": 0.02459
+        },
+        "bias": {
+          "mean": 0.00573,
+          "sd": 0.21542
+        },
+        "pred_sd": {
+          "mean": 2.41469,
+          "sd": 0.20566
+        },
+        "high_bias": {
+          "mean": -3.3613,
+          "sd": 0.28227
+        },
+        "high_mae": {
+          "mean": 3.36174,
+          "sd": 0.28113
+        },
+        "low_bias": {
+          "mean": 1.82913,
+          "sd": 0.367
+        },
+        "low_mae": {
+          "mean": 2.19595,
+          "sd": 0.21549
+        },
+        "high_recall": {
+          "mean": 0.04304,
+          "sd": 0.03012
+        },
+        "high_fpr": {
+          "mean": 0.00236,
+          "sd": 0.00297
+        },
+        "review_recall": {
+          "mean": 0.43783,
+          "sd": 0.01191
+        },
+        "review_precision": {
+          "mean": 0.2014,
+          "sd": 0.00548
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.69213,
+          "sd": 0.00517
+        },
+        "mae": {
+          "mean": 1.61044,
+          "sd": 0.00552
+        },
+        "bias": {
+          "mean": 0.0074,
+          "sd": 0.06407
+        },
+        "pred_sd": {
+          "mean": 2.39172,
+          "sd": 0.07225
+        },
+        "high_bias": {
+          "mean": -3.35554,
+          "sd": 0.08768
+        },
+        "high_mae": {
+          "mean": 3.35554,
+          "sd": 0.08768
+        },
+        "low_bias": {
+          "mean": 1.84821,
+          "sd": 0.1212
+        },
+        "low_mae": {
+          "mean": 2.16266,
+          "sd": 0.07181
+        },
+        "high_recall": {
+          "mean": 0.03587,
+          "sd": 0.01037
+        },
+        "high_fpr": {
+          "mean": 0.00108,
+          "sd": 0.00031
+        },
+        "review_recall": {
+          "mean": 0.44174,
+          "sd": 0.0106
+        },
+        "review_precision": {
+          "mean": 0.2032,
+          "sd": 0.00487
+        }
+      }
+    },
+    "add_score": {
+      "100": {
+        "qwk": {
+          "mean": 0.68497,
+          "sd": 0.01603
+        },
+        "mae": {
+          "mean": 1.64365,
+          "sd": 0.02876
+        },
+        "bias": {
+          "mean": 0.00452,
+          "sd": 0.21985
+        },
+        "pred_sd": {
+          "mean": 2.43087,
+          "sd": 0.20562
+        },
+        "high_bias": {
+          "mean": -3.35761,
+          "sd": 0.27872
+        },
+        "high_mae": {
+          "mean": 3.35804,
+          "sd": 0.27764
+        },
+        "low_bias": {
+          "mean": 1.81957,
+          "sd": 0.37054
+        },
+        "low_mae": {
+          "mean": 2.19922,
+          "sd": 0.21358
+        },
+        "high_recall": {
+          "mean": 0.04478,
+          "sd": 0.03177
+        },
+        "high_fpr": {
+          "mean": 0.00257,
+          "sd": 0.00317
+        },
+        "review_recall": {
+          "mean": 0.4337,
+          "sd": 0.03065
+        },
+        "review_precision": {
+          "mean": 0.1995,
+          "sd": 0.0141
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.69216,
+          "sd": 0.00502
+        },
+        "mae": {
+          "mean": 1.61022,
+          "sd": 0.0055
+        },
+        "bias": {
+          "mean": 0.00718,
+          "sd": 0.0633
+        },
+        "pred_sd": {
+          "mean": 2.39377,
+          "sd": 0.07104
+        },
+        "high_bias": {
+          "mean": -3.35891,
+          "sd": 0.08302
+        },
+        "high_mae": {
+          "mean": 3.35891,
+          "sd": 0.08302
+        },
+        "low_bias": {
+          "mean": 1.84737,
+          "sd": 0.11928
+        },
+        "low_mae": {
+          "mean": 2.16298,
+          "sd": 0.06891
+        },
+        "high_recall": {
+          "mean": 0.03543,
+          "sd": 0.0105
+        },
+        "high_fpr": {
+          "mean": 0.00108,
+          "sd": 0.00031
+        },
+        "review_recall": {
+          "mean": 0.44391,
+          "sd": 0.01237
+        },
+        "review_precision": {
+          "mean": 0.2042,
+          "sd": 0.00569
+        }
+      }
+    },
+    "add_vectors": {
+      "100": {
+        "qwk": {
+          "mean": 0.68903,
+          "sd": 0.01629
+        },
+        "mae": {
+          "mean": 1.64445,
+          "sd": 0.03635
+        },
+        "bias": {
+          "mean": 0.00869,
+          "sd": 0.22481
+        },
+        "pred_sd": {
+          "mean": 2.46444,
+          "sd": 0.19427
+        },
+        "high_bias": {
+          "mean": -3.22598,
+          "sd": 0.28655
+        },
+        "high_mae": {
+          "mean": 3.23033,
+          "sd": 0.28135
+        },
+        "low_bias": {
+          "mean": 1.78471,
+          "sd": 0.3676
+        },
+        "low_mae": {
+          "mean": 2.18234,
+          "sd": 0.20733
+        },
+        "high_recall": {
+          "mean": 0.05783,
+          "sd": 0.04081
+        },
+        "high_fpr": {
+          "mean": 0.00353,
+          "sd": 0.0036
+        },
+        "review_recall": {
+          "mean": 0.46543,
+          "sd": 0.05081
+        },
+        "review_precision": {
+          "mean": 0.2141,
+          "sd": 0.02337
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.70477,
+          "sd": 0.00599
+        },
+        "mae": {
+          "mean": 1.59405,
+          "sd": 0.01552
+        },
+        "bias": {
+          "mean": -0.00705,
+          "sd": 0.06576
+        },
+        "pred_sd": {
+          "mean": 2.43775,
+          "sd": 0.07475
+        },
+        "high_bias": {
+          "mean": -3.12837,
+          "sd": 0.08755
+        },
+        "high_mae": {
+          "mean": 3.13141,
+          "sd": 0.08675
+        },
+        "low_bias": {
+          "mean": 1.76257,
+          "sd": 0.1378
+        },
+        "low_mae": {
+          "mean": 2.11517,
+          "sd": 0.0736
+        },
+        "high_recall": {
+          "mean": 0.04826,
+          "sd": 0.02053
+        },
+        "high_fpr": {
+          "mean": 0.00256,
+          "sd": 0.00107
+        },
+        "review_recall": {
+          "mean": 0.54283,
+          "sd": 0.03578
+        },
+        "review_precision": {
+          "mean": 0.2497,
+          "sd": 0.01646
+        }
+      }
+    }
+  },
+  "new": {
+    "n": 2552,
+    "high_n": 156,
+    "semantic": {
+      "qwk": {
+        "mean": 0.2064,
+        "sd": 0.0
+      },
+      "mae": {
+        "mean": 3.39988,
+        "sd": 0.0
+      },
+      "bias": {
+        "mean": -3.04761,
+        "sd": 0.0
+      },
+      "pred_sd": {
+        "mean": 1.6059,
+        "sd": 0.0
+      },
+      "high_bias": {
+        "mean": -7.60256,
+        "sd": 0.0
+      },
+      "high_mae": {
+        "mean": 7.60256,
+        "sd": 0.0
+      },
+      "low_bias": {
+        "mean": 0.2881,
+        "sd": 0.0
+      },
+      "low_mae": {
+        "mean": 1.40084,
+        "sd": 0.0
+      },
+      "high_recall": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "high_fpr": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "review_recall": {
+        "mean": 0.1859,
+        "sd": 0.0
+      },
+      "review_precision": {
+        "mean": 0.11373,
+        "sd": 0.0
+      }
+    },
+    "style": {
+      "qwk": {
+        "mean": 0.63228,
+        "sd": 0.0
+      },
+      "mae": {
+        "mean": 1.73374,
+        "sd": 0.0
+      },
+      "bias": {
+        "mean": 0.20004,
+        "sd": 0.0
+      },
+      "pred_sd": {
+        "mean": 2.11274,
+        "sd": 0.0
+      },
+      "high_bias": {
+        "mean": -3.14744,
+        "sd": 0.0
+      },
+      "high_mae": {
+        "mean": 3.16026,
+        "sd": 0.0
+      },
+      "low_bias": {
+        "mean": 2.4238,
+        "sd": 0.0
+      },
+      "low_mae": {
+        "mean": 2.5428,
+        "sd": 0.0
+      },
+      "high_recall": {
+        "mean": 0.04487,
+        "sd": 0.0
+      },
+      "high_fpr": {
+        "mean": 0.00626,
+        "sd": 0.0
+      },
+      "review_recall": {
+        "mean": 0.36538,
+        "sd": 0.0
+      },
+      "review_precision": {
+        "mean": 0.22353,
+        "sd": 0.0
+      }
+    },
+    "base": {
+      "100": {
+        "qwk": {
+          "mean": 0.64083,
+          "sd": 0.01874
+        },
+        "mae": {
+          "mean": 1.74048,
+          "sd": 0.01884
+        },
+        "bias": {
+          "mean": 0.01673,
+          "sd": 0.22278
+        },
+        "pred_sd": {
+          "mean": 2.2262,
+          "sd": 0.20628
+        },
+        "high_bias": {
+          "mean": -3.20734,
+          "sd": 0.30224
+        },
+        "high_mae": {
+          "mean": 3.22337,
+          "sd": 0.28939
+        },
+        "low_bias": {
+          "mean": 2.10289,
+          "sd": 0.32003
+        },
+        "low_mae": {
+          "mean": 2.33145,
+          "sd": 0.20977
+        },
+        "high_recall": {
+          "mean": 0.04968,
+          "sd": 0.03278
+        },
+        "high_fpr": {
+          "mean": 0.00626,
+          "sd": 0.00484
+        },
+        "review_recall": {
+          "mean": 0.36538,
+          "sd": 0.0
+        },
+        "review_precision": {
+          "mean": 0.22353,
+          "sd": 0.0
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.64594,
+          "sd": 0.00614
+        },
+        "mae": {
+          "mean": 1.72574,
+          "sd": 0.00347
+        },
+        "bias": {
+          "mean": 0.02021,
+          "sd": 0.07327
+        },
+        "pred_sd": {
+          "mean": 2.23226,
+          "sd": 0.07235
+        },
+        "high_bias": {
+          "mean": -3.20506,
+          "sd": 0.0918
+        },
+        "high_mae": {
+          "mean": 3.21667,
+          "sd": 0.08985
+        },
+        "low_bias": {
+          "mean": 2.09698,
+          "sd": 0.1146
+        },
+        "low_mae": {
+          "mean": 2.30755,
+          "sd": 0.07392
+        },
+        "high_recall": {
+          "mean": 0.04365,
+          "sd": 0.01117
+        },
+        "high_fpr": {
+          "mean": 0.00592,
+          "sd": 0.00167
+        },
+        "review_recall": {
+          "mean": 0.36538,
+          "sd": 0.0
+        },
+        "review_precision": {
+          "mean": 0.22353,
+          "sd": 0.0
+        }
+      }
+    },
+    "add_score": {
+      "100": {
+        "qwk": {
+          "mean": 0.64035,
+          "sd": 0.01918
+        },
+        "mae": {
+          "mean": 1.74507,
+          "sd": 0.02074
+        },
+        "bias": {
+          "mean": 0.01554,
+          "sd": 0.22535
+        },
+        "pred_sd": {
+          "mean": 2.24137,
+          "sd": 0.20748
+        },
+        "high_bias": {
+          "mean": -3.21462,
+          "sd": 0.30394
+        },
+        "high_mae": {
+          "mean": 3.22923,
+          "sd": 0.29191
+        },
+        "low_bias": {
+          "mean": 2.08897,
+          "sd": 0.32768
+        },
+        "low_mae": {
+          "mean": 2.32849,
+          "sd": 0.21163
+        },
+        "high_recall": {
+          "mean": 0.04776,
+          "sd": 0.03199
+        },
+        "high_fpr": {
+          "mean": 0.00632,
+          "sd": 0.00494
+        },
+        "review_recall": {
+          "mean": 0.36487,
+          "sd": 0.00723
+        },
+        "review_precision": {
+          "mean": 0.22322,
+          "sd": 0.00443
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.64669,
+          "sd": 0.00635
+        },
+        "mae": {
+          "mean": 1.72348,
+          "sd": 0.00361
+        },
+        "bias": {
+          "mean": 0.01968,
+          "sd": 0.07463
+        },
+        "pred_sd": {
+          "mean": 2.23498,
+          "sd": 0.07368
+        },
+        "high_bias": {
+          "mean": -3.21247,
+          "sd": 0.09661
+        },
+        "high_mae": {
+          "mean": 3.22304,
+          "sd": 0.09416
+        },
+        "low_bias": {
+          "mean": 2.09029,
+          "sd": 0.11766
+        },
+        "low_mae": {
+          "mean": 2.3038,
+          "sd": 0.07672
+        },
+        "high_recall": {
+          "mean": 0.04,
+          "sd": 0.01054
+        },
+        "high_fpr": {
+          "mean": 0.00555,
+          "sd": 0.00176
+        },
+        "review_recall": {
+          "mean": 0.36442,
+          "sd": 0.00319
+        },
+        "review_precision": {
+          "mean": 0.22294,
+          "sd": 0.00195
+        }
+      }
+    },
+    "add_vectors": {
+      "100": {
+        "qwk": {
+          "mean": 0.6583,
+          "sd": 0.01834
+        },
+        "mae": {
+          "mean": 1.71653,
+          "sd": 0.02631
+        },
+        "bias": {
+          "mean": 0.03961,
+          "sd": 0.22198
+        },
+        "pred_sd": {
+          "mean": 2.29461,
+          "sd": 0.19124
+        },
+        "high_bias": {
+          "mean": -3.03362,
+          "sd": 0.30633
+        },
+        "high_mae": {
+          "mean": 3.04843,
+          "sd": 0.29606
+        },
+        "low_bias": {
+          "mean": 2.00783,
+          "sd": 0.31394
+        },
+        "low_mae": {
+          "mean": 2.28242,
+          "sd": 0.19833
+        },
+        "high_recall": {
+          "mean": 0.05212,
+          "sd": 0.03698
+        },
+        "high_fpr": {
+          "mean": 0.00597,
+          "sd": 0.00524
+        },
+        "review_recall": {
+          "mean": 0.41026,
+          "sd": 0.0241
+        },
+        "review_precision": {
+          "mean": 0.25098,
+          "sd": 0.01475
+        }
+      },
+      "500": {
+        "qwk": {
+          "mean": 0.68478,
+          "sd": 0.00588
+        },
+        "mae": {
+          "mean": 1.66179,
+          "sd": 0.00976
+        },
+        "bias": {
+          "mean": 0.02817,
+          "sd": 0.06778
+        },
+        "pred_sd": {
+          "mean": 2.34714,
+          "sd": 0.07149
+        },
+        "high_bias": {
+          "mean": -2.88048,
+          "sd": 0.09147
+        },
+        "high_mae": {
+          "mean": 2.88862,
+          "sd": 0.08906
+        },
+        "low_bias": {
+          "mean": 1.86623,
+          "sd": 0.11432
+        },
+        "low_mae": {
+          "mean": 2.17955,
+          "sd": 0.06466
+        },
+        "high_recall": {
+          "mean": 0.05179,
+          "sd": 0.01649
+        },
+        "high_fpr": {
+          "mean": 0.00414,
+          "sd": 0.00169
+        },
+        "review_recall": {
+          "mean": 0.4534,
+          "sd": 0.02035
+        },
+        "review_precision": {
+          "mean": 0.27737,
+          "sd": 0.01245
+        }
+      }
+    }
+  }
+}

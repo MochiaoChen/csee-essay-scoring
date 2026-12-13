@@ -22,6 +22,10 @@ The last two rows average 100 support samples. Matching the score spread improve
 
 On a third set of 2,000 graduation essays, reviewing the highest-ranked 10% by frozen writing features found 54 of 110 essays graded at least 15 by humans. Adding 500 target labels and a character kernel raised that count to about 56. Batch adjustment improved threshold recall but left the ranking unchanged. See the [offline study](docs/offline.md) and [results](reports/offline.json).
 
+## MiniLM and LoRA
+
+On 2,552 additional graduation essays with the same 500 training labels, three MiniLM adapters averaged together achieved QWK 0.710 versus 0.675 for frozen features. Blending their predictions with the frozen model reduced MAE from 1.668 to 1.611. See the [Colab experiment](docs/minilm.md) and [matched comparisons](reports/matched.json).
+
 ## Cycling results
 
 | Method | QWK ↑ | MAE ↓ | Within 2 points |
