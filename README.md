@@ -30,6 +30,10 @@ On 2,552 additional graduation essays with the same 500 training labels, three M
 
 On the matched 2,552 essays, MiniLM LoRA had higher QWK (0.711) than fully fine-tuned DeBERTa-v3-base (0.677) or Qwen3-0.6B LoRA (0.616). Averaging all three gave the lowest MAE in this comparison (1.566). See [training and high-score analysis](docs/backbones.md).
 
+## Scoring objectives
+
+On frozen features, ordinal regression and pairwise ranking yielded similar agreement to squared error. Rescaling scores improved high-score recall but increased absolute error and false positives. See the [controlled comparison](docs/objectives.md).
+
 ## Cycling results
 
 | Method | QWK ↑ | MAE ↓ | Within 2 points |

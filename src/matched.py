@@ -27,7 +27,7 @@ def compare(y, preds, reference="frozen"):
     return out
 
 
-if __name__ == "__main__":
+def matched_features():
     train, _ = split_data()
     rows = graduation(0, 6552)
     x = np.load("data/minilm.npz")
@@ -42,6 +42,11 @@ if __name__ == "__main__":
     emb = z[len(train) :]
     y = np.array([r["gold"] for r in rows])
     features = np.c_[style["pred"], source.predict(emb), 2 * emb]
+    return features, y, ix, adapter
+
+
+if __name__ == "__main__":
+    features, y, ix, adapter = matched_features()
     frozen = Ridge(alpha=4).fit(features[ix], y[ix]).predict(features[4000:])
     lora = adapter["pred"][4000:].astype(float)
     predictions = dict(frozen=frozen, lora=lora, average=(lora + frozen) / 2)
