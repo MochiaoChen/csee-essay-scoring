@@ -1,0 +1,207 @@
+{
+  "audit": {
+    "rows": 13270,
+    "shared_ids": 6309,
+    "unique_text_pairs": 6301,
+    "cross_task_correlation": 0.5421135694957312,
+    "test_size": 2552,
+    "source_test_overlap": 1986,
+    "remaining_source": 3421,
+    "ridge_max_difference": 2.842170943040401e-14
+  },
+  "original_traits": {
+    "content": {
+      "mae": 0.7661768078430319
+    },
+    "language": {
+      "mae": 0.7311529961405877
+    },
+    "structure": {
+      "mae": 0.4965619012993705
+    }
+  },
+  "original": {
+    "total": {
+      "qwk": 0.61721,
+      "mae": 1.79996,
+      "bias": 0.1107,
+      "pred_sd": 2.12102,
+      "high_bias": -3.1859,
+      "high_mae": 3.1859,
+      "low_bias": 2.35491,
+      "low_mae": 2.56367,
+      "high_recall": 0.00641,
+      "high_fpr": 0.00042,
+      "review_recall": 0.44872,
+      "review_precision": 0.27451
+    },
+    "auxiliary": {
+      "qwk": 0.61485,
+      "mae": 1.80603,
+      "bias": 0.03174,
+      "pred_sd": 2.12618,
+      "high_bias": -3.21474,
+      "high_mae": 3.21474,
+      "low_bias": 2.29958,
+      "low_mae": 2.51879,
+      "high_recall": 0.00641,
+      "high_fpr": 0.0,
+      "review_recall": 0.42949,
+      "review_precision": 0.26275,
+      "qwk_delta_ci95": [
+        -0.0061,
+        0.0014
+      ],
+      "mae_delta_ci95": [
+        -0.0055,
+        0.0174
+      ]
+    }
+  },
+  "original_seed_qwk": {
+    "total": [
+      0.6165880900977154,
+      0.6121181740477246,
+      0.6120971516890201,
+      0.6073128693648849,
+      0.6067686219680813
+    ],
+    "auxiliary": [
+      0.6085181282188507,
+      0.6025917297366699,
+      0.6098923584441747,
+      0.6079947816074035,
+      0.6163143405885514
+    ]
+  },
+  "same_size_traits": {
+    "content": {
+      "mae": 0.7700873658434725
+    },
+    "language": {
+      "mae": 0.7316932322977104
+    },
+    "structure": {
+      "mae": 0.4936474798171311
+    }
+  },
+  "same_size": {
+    "total": {
+      "qwk": 0.61223,
+      "mae": 1.7982,
+      "bias": 0.14655,
+      "pred_sd": 2.07722,
+      "high_bias": -3.16987,
+      "high_mae": 3.16987,
+      "low_bias": 2.44781,
+      "low_mae": 2.63779,
+      "high_recall": 0.00641,
+      "high_fpr": 0.0,
+      "review_recall": 0.44231,
+      "review_precision": 0.27059
+    },
+    "auxiliary": {
+      "qwk": 0.60948,
+      "mae": 1.79937,
+      "bias": 0.19671,
+      "pred_sd": 2.06695,
+      "high_bias": -3.16346,
+      "high_mae": 3.16346,
+      "low_bias": 2.50104,
+      "low_mae": 2.69729,
+      "high_recall": 0.0,
+      "high_fpr": 0.0,
+      "review_recall": 0.44231,
+      "review_precision": 0.27059,
+      "qwk_delta_ci95": [
+        -0.0063,
+        0.0007
+      ],
+      "mae_delta_ci95": [
+        -0.0088,
+        0.011
+      ]
+    }
+  },
+  "same_size_seed_qwk": {
+    "total": [
+      0.6087918335160418,
+      0.5998528325841213,
+      0.6131454768142801,
+      0.5955782730238292,
+      0.6075462584260445
+    ],
+    "auxiliary": [
+      0.5987813274472021,
+      0.5999908544847887,
+      0.6051683213511159,
+      0.5968852096704671,
+      0.6107285931280559
+    ]
+  },
+  "exclude_shared_traits": {
+    "content": {
+      "mae": 0.7655700995560537
+    },
+    "language": {
+      "mae": 0.7334430942364434
+    },
+    "structure": {
+      "mae": 0.490848836813087
+    }
+  },
+  "exclude_shared": {
+    "total": {
+      "qwk": 0.61247,
+      "mae": 1.79996,
+      "bias": 0.10639,
+      "pred_sd": 2.09193,
+      "high_bias": -3.16667,
+      "high_mae": 3.16667,
+      "low_bias": 2.38727,
+      "low_mae": 2.56263,
+      "high_recall": 0.00641,
+      "high_fpr": 0.0,
+      "review_recall": 0.42949,
+      "review_precision": 0.26275
+    },
+    "auxiliary": {
+      "qwk": 0.61088,
+      "mae": 1.79467,
+      "bias": 0.09679,
+      "pred_sd": 2.05727,
+      "high_bias": -3.20192,
+      "high_mae": 3.20192,
+      "low_bias": 2.41649,
+      "low_mae": 2.58351,
+      "high_recall": 0.00641,
+      "high_fpr": 0.0,
+      "review_recall": 0.44872,
+      "review_precision": 0.27451,
+      "qwk_delta_ci95": [
+        -0.0051,
+        0.0018
+      ],
+      "mae_delta_ci95": [
+        -0.0153,
+        0.0049
+      ]
+    }
+  },
+  "exclude_shared_seed_qwk": {
+    "total": [
+      0.615230692716257,
+      0.6051016687156872,
+      0.6104828844539859,
+      0.6010409435010181,
+      0.6121318875254971
+    ],
+    "auxiliary": [
+      0.6048924073208841,
+      0.6008192060865507,
+      0.6030274287197739,
+      0.6011070668207065,
+      0.6140778554580704
+    ]
+  }
+}

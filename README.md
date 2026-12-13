@@ -34,6 +34,10 @@ On the matched 2,552 essays, MiniLM LoRA had higher QWK (0.711) than fully fine-
 
 On frozen features, ordinal regression and pairwise ranking yielded similar agreement to squared error. Rescaling scores improved high-score recall but increased absolute error and false positives. See the [controlled comparison](docs/objectives.md).
 
+## Trait supervision and split audit
+
+The original splits separate normalized essay texts. Across prompts, 1,986 of 2,552 graduation test IDs also occur in cycling training. Author identity is unconfirmed. [Removing matching IDs and testing auxiliary trait supervision](docs/multitask.md) gave similar QWK to a size-matched control. The public CSV lacks separate rater scores.
+
 ## Cycling results
 
 | Method | QWK ↑ | MAE ↓ | Within 2 points |
