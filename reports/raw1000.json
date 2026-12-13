@@ -1,0 +1,12 @@
+{
+  "samples": 1000,
+  "scored": 1000,
+  "pending": 0,
+  "mae": 1.5465,
+  "rmse": 1.9626,
+  "qwk": 0.735361,
+  "mean_error": -0.0915,
+  "exact_match_pct": 9.4,
+  "within_1_pct": 47.9,
+  "within_2_pct": 75.6
+}
